@@ -10,9 +10,9 @@ The platform includes three main systems:
 
 ---
 
-## 🔗 Figma Projects
+##  Figma Projects
 
-### 🌐 Web Application
+###  Web Application
 
 ![Web Sunshine Preview](./main.png)
 
@@ -20,7 +20,7 @@ Interactive prototype for the **Responsive Web** version.
 
 [**View Web Design on Figma**](https://www.figma.com/design/YbvrcCQ1YkWezTiVdje6cg/Web-Sunshine?node-id=0-1&t=lWkhgL9DnHbDUpbr-1)
 
-### 📱 Mobile Application
+###  Mobile Application
 
 ![Web Sunshine Preview](./mainapp.png)
 
@@ -30,7 +30,7 @@ Interactive prototype for the **Mobile Application** version.
 
 ---
 
-# 🌐 Web Features
+#  Web Features
 
 * Home & Product Categories
 * Product Details & Favorites
@@ -42,7 +42,7 @@ Interactive prototype for the **Mobile Application** version.
 * Customer Chat
 * Online Order & Delivery Tracking
 
-### 👨‍💼 Employee
+###  Employee
 
 * Promotion & Discount Management
 * Customer Chat
@@ -50,7 +50,7 @@ Interactive prototype for the **Mobile Application** version.
 * Accounting & Sales History
 * Stock Management (Add / Edit / Delete / Price)
 
-### 👑 Admin
+###  Admin
 
 * Employee Role Management
 * Sales Analytics & Graphs
@@ -59,7 +59,7 @@ Interactive prototype for the **Mobile Application** version.
 
 ---
 
-# 📱 Mobile Features
+#  Mobile Features
 
 * Home & Product Categories
 * Product Search & Scanner
